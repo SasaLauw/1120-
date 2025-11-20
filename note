@@ -1,0 +1,8 @@
+Week 11 （2025/11/20）
+• WPF 的命令（Commanding）系統是一種強大的機制，它允許您將操作的邏輯與執行操作的UI元素（如按鈕、選單項、快捷鍵）分離，而 Command Binding（命令綁定）正是實現這種分離的關鍵物件。
+•命令綁定 （Command Binding）：
+• 核心物件，它將 命令 （Command）與實際的 處理邏輯（Handler） 連結起來。
+•一個 CommandBinding 物件包含以下兩個事件處理器：
+-Executed 處理器：包含當命令被執行時要執行的程式碼（即ICommand.Execute（）的實際邏輯）。
+-CanExecute 處理器：包含判斷命令是否可執行的邏輯程式碼（即ICommand.CanExecute（）的實際邏輯）
+ CommandBinding 會被放置在應用程式的元素樹中（通常是 Window 或根元素）的CommandBindings 集合內。
